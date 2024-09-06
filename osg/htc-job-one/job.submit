@@ -1,0 +1,21 @@
+## Job
+executable = run.sh
+
+## Log
+error = stderr.log
+output = stdout.log
+log = submit.log
+
+## Resources
+request_cpus = 1
+request_memory = 20 MB
+request_disk = 20 MB
+
+## Transfer
+transfer_input_files = one.py
+
+## Accounting
++ProjectName="osg.TG-INI200001"
+
+## Submit
+queue 1

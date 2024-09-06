@@ -1,0 +1,23 @@
+## Job
+executable = run.sh
+
+## Container
+
+#+SingularityImage = "/cvmfs/singularity.opensciencegrid.org/opensciencegrid/osgvo-ubuntu-20.04:latest"
++SingularityImage = "stash:///osgconnect/protected/${USER}/container-v1.sif"
+
+## Log
+error = job-$(Cluster).$(Process)-stderr.log
+output = job-$(Cluster).$(Process)-stdout.log
+log = job-$(Cluster).$(Process)-submit.log
+
+## Resources
+request_cpus = 1
+request_memory = 60 MB
+request_disk = 60 MB
+
+## Transfer
+transfer_input_files = one.py
+
+## Submit
+queue 1
