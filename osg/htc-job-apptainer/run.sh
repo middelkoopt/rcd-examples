@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo "=== htc-job-one/run.sh $(date) $(hostname)"
+echo "=== htc-job-apptainer/run.sh $(date) $(hostname)"
 echo "PWD:$PWD"
 echo "IP:$(curl ip.me)"
 cat /etc/*release

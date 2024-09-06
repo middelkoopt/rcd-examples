@@ -1,10 +1,12 @@
+## Accounting
++ProjectName="$PROJECT"
+
 ## Job
 executable = run.sh
 
 ## Container
-
-#+SingularityImage = "/cvmfs/singularity.opensciencegrid.org/opensciencegrid/osgvo-ubuntu-20.04:latest"
-+SingularityImage = "stash:///osgconnect/protected/${USER}/container-v1.sif"
+#+SingularityImage = "/cvmfs/singularity.opensciencegrid.org/htc/debian:12"
++SingularityImage = "osdf://${DATA}/container-v1.sif"
 
 ## Log
 error = job-$(Cluster).$(Process)-stderr.log
