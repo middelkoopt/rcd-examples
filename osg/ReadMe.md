@@ -19,7 +19,7 @@ grep $USER /etc/condor/UserToProjectMap.txt
 ## Jobs
 Submit simple job with default project
 ```bash
-( cd htc-job-one ; condor_submit job.submit )
+( cd htc-job-one ; condor_submit -append "+ProjectName = \"$PROJECT\"" job.submit )
 condor_q
 condor_q $USER
 condor_history $USER
